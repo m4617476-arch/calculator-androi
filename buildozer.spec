@@ -3,7 +3,7 @@
 # --- شناسهٔ برنامه ---
 title = Calculator
 package.name = calculator
-package.domain = org.rafiee
+package.domain = com.m4617476arch
 
 # --- فایل‌ها ---
 source.dir = .
@@ -12,6 +12,7 @@ source.exclude_dirs = .github,__pycache__
 
 # --- نسخه ---
 version = 0.1
+android.numeric_version = 1
 
 # --- پایتون و کتابخانه‌ها ---
 requirements = python3,kivy==2.3.0
