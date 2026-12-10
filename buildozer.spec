@@ -33,6 +33,9 @@ android.permissions =
 # --- بوت‌استرپ ---
 p4a.bootstrap = sdl2
 
+# نسخهٔ پایدار python-for-android (روی پایتون ۳.۱۱ کار می‌کند، نه ۳.۱۴)
+p4a.branch = v2024.01.21
+
 [buildozer]
 log_level = 2
 warn_on_root = 1
